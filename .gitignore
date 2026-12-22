@@ -2,4 +2,4 @@ build/
 install/
 log/
 src/wpr_simulation2/
-*.log
+*.logsrc/.vscode/
